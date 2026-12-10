@@ -683,3 +683,8 @@ body.page-calendar { background: var(--green); }
   .hero-home .hero-sub { font-size: 0.62rem; letter-spacing: 0.08em; white-space: nowrap; }
   .hero-home .hero-tagline { font-size: 1.25rem; }
 }
+
+/* Past results link in the Leagues & Tournaments section */
+.past-results-link { margin-top: 1.75rem; }
+.btn-light { background: #fff; color: var(--green); border: 2px solid #fff; }
+.btn-light:hover { background: transparent; color: #fff; }
